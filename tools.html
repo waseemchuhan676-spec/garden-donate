@@ -48,6 +48,7 @@ gtag('js',new Date());gtag('config','G-3V9ND28MWL');
       "url":"https://gardendonate.online/tools.html",
       "applicationCategory":"UtilityApplication",
       "operatingSystem":"Web",
+      "dateModified":"2026-11-22",
       "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
     },
     {
@@ -63,7 +64,9 @@ gtag('js',new Date());gtag('config','G-3V9ND28MWL');
         {"@type":"Question","name":"What is fair market value?","acceptedAnswer":{"@type":"Answer","text":"Fair Market Value (FMV) is the price at which property would change hands between a willing buyer and a willing seller, neither being under any compulsion to buy or sell, and both having reasonable knowledge of the relevant facts. For used garden tools, that means thrift-shop value — what a resale store would charge for the same item in similar condition."}},
         {"@type":"Question","name":"Can I deduct what I originally paid for a tool?","acceptedAnswer":{"@type":"Answer","text":"No. You cannot deduct the original sticker price you paid years ago, nor the replacement cost of a new tool. You must use the item’s Fair Market Value on the date of contribution — the thrift-shop value in comparable condition."}},
         {"@type":"Question","name":"Do I need a receipt for donated tools?","acceptedAnswer":{"@type":"Answer","text":"Yes. Keep a written receipt from the charity showing the date, the items donated and their values. The receipt worksheet on this page builds an itemized record you can print and keep with your tax documents."}},
-        {"@type":"Question","name":"What if a single donated item is worth more than $500?","acceptedAnswer":{"@type":"Answer","text":"For non-cash donations over $500, the IRS generally requires Form 8283, and an individual item claimed at over $500 needs a qualified appraisal attached to your return. See the tax deductibility guide for the full IRS rules."}}
+        {"@type":"Question","name":"What if a single donated item is worth more than $500?","acceptedAnswer":{"@type":"Answer","text":"For non-cash donations over $500 in total for the year, the IRS generally requires Form 8283. A qualified appraisal is required only when a single item — or a group of similar items — is claimed at over $5,000. The one exception: a household item that is not in good used condition or better and claimed at over $500 also needs a qualified appraisal. See the tax deductibility guide for the full IRS rules."}},
+        {"@type":"Question","name":"How much is a donated lawn mower worth?","acceptedAnswer":{"@type":"Answer","text":"The Salvation Army Donation Value Guide lists a push mower at $26–$104 and a riding mower at $104–$311. Pick a value inside the range that fits your mower’s age and condition, and use the calculator on this page to sanity-check it. See the riding mower donation guide for pickup rules."}},
+        {"@type":"Question","name":"What happened to TurboTax ItsDeductible?","acceptedAnswer":{"@type":"Answer","text":"Intuit discontinued ItsDeductible on 21 October 2025. The Salvation Army and Goodwill donation value guides are the free replacements for looking up thrift-store values — and the calculator on this page estimates the same fair market value from your item’s price, age and condition."}}
       ]
     }
   ]
@@ -243,6 +246,7 @@ footer{background:#142d1f;color:#dcebdc;padding:45px 0}
 <a href="#decision-wizard">🔄 Donate, Repair, or Recycle?</a>
 <a href="#safety-checklist">⚡ Equipment Safety Inspection</a>
 <a href="#receipt-builder">📝 Donation Receipt Worksheet</a>
+<a href="#fmv-reference">📋 Typical Thrift-Store Values</a>
 </div>
 <div style="margin-top:16px;background:rgba(255,255,255,0.15);padding:10px 16px;border-radius:10px;font-size:14px;color:#e8f5ea">
 🌱 <em>Need tools for your garden on a budget?</em> <a href="where-to-donate.html#free-garden-tools" style="color:#dcfce7;font-weight:800;text-decoration:underline">Find out how to get free garden tools from tool libraries & local allotments →</a>
@@ -324,16 +328,40 @@ footer{background:#142d1f;color:#dcebdc;padding:45px 0}
 <div style="background:#fff;padding:14px;border-radius:8px;border:1px solid var(--line);margin-top:12px">
 <div style="font-weight:800;font-size:13px;color:var(--muted);text-transform:uppercase">Estimated Thrift Resale Benchmark</div>
 <div style="font-size:18px;font-weight:900;color:var(--g)" id="valThrift">$0 – $0</div>
-<small style="color:var(--muted)">Charity thrift stores (Goodwill, Habitat ReStore) typically price items between 20% to 35% of retail.</small>
+<small style="color:var(--muted)">Charity thrift stores (Goodwill, Habitat ReStore) typically price items between 20% to 35% of retail. Goodwill’s own value guide uses the same idea: 30% of the original price for items it does not list.</small>
 </div>
 <div style="margin-top:15px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
 <button class="btn secondary btn-sm" id="addFromCalcBtn" type="button">➕ Add to Donation Receipt Builder</button>
 
 </div>
 <div class="notice">
-<strong>Important Note Regarding Valuation & Taxes:</strong> This estimator provides illustrative open-market thrift benchmarks for personal planning and record-keeping. Donation receipts depend entirely on the receiving organization. Tax deductibility depends on applicable laws, non-profit 501(c)(3) status, and individual tax circumstances. Donors should retain signed receipts and consult a qualified tax professional or IRS Publication 561 for advice. Garden Tool Donation Finder does not provide legal, accounting, or tax advice.
+<strong>Important Note Regarding Valuation & Taxes:</strong> This estimator provides illustrative open-market thrift benchmarks for personal planning and record-keeping. Donation receipts depend entirely on the receiving organization. Tax deductibility depends on applicable laws, non-profit 501(c)(3) status, and individual tax circumstances. Donors should retain signed receipts and consult a qualified tax professional or IRS Publication 561 (December 2025 edition) for advice. Garden Tool Donation Finder does not provide legal, accounting, or tax advice.
 </div>
 </div>
+</div>
+</div>
+</section>
+
+
+<!-- FMV REFERENCE TABLE (static, crawlable) -->
+<section class="alt" id="fmv-reference">
+<div class="wrap">
+<div class="section-head">
+<h2>Typical Thrift-Store Values for Donated Garden Tools</h2>
+<p>Published value ranges from charity donation guides — use them as a cross-check for the calculator above. The charity does not set your value: you choose a figure within the range that fits your item’s age and condition.</p>
+</div>
+<div class="tool-card">
+<table class="receipt-table">
+<thead>
+<tr><th>Item</th><th>Typical fair market value</th><th>Source</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Push / walk-behind mower</strong></td><td>$26 – $104</td><td>Salvation Army Donation Value Guide</td></tr>
+<tr><td><strong>Riding mower / lawn tractor</strong></td><td>$104 – $311</td><td>Salvation Army Donation Value Guide</td></tr>
+<tr><td><strong>Edger</strong></td><td>$5 – $25</td><td>Goodwill of Southeast Georgia Donation Value Guide (2017)</td></tr>
+</tbody>
+</table>
+<p style="font-size:14px;color:var(--muted);margin:12px 0 0">For items not listed in a guide, Goodwill’s published rule of thumb is 30% of the item’s original price. All ranges assume good used condition or better; a broken or incomplete item is worth less, and may not be deductible at all. Full rules: <a href="articles/are-garden-tool-donations-tax-deductible.html">Are Garden Tool Donations Tax Deductible?</a> · <a href="articles/where-to-donate-a-riding-lawn-mower.html">Riding mower values &amp; pickup</a></p>
 </div>
 </div>
 </section>
@@ -559,10 +587,13 @@ footer{background:#142d1f;color:#dcebdc;padding:45px 0}
 </div>
 <section id="tools-faq" style="max-width:880px;margin:40px auto 0;padding:0 20px">
 <h2 style="font-size:24px;color:#163022;margin:0 0 14px;border-bottom:2px solid #eaf4ec;padding-bottom:8px">Frequently Asked Questions About Donating Garden Tools</h2>
+<p style="font-size:13px;color:#617067;margin:0 0 4px">Last updated 22 November 2026. Values checked against the Salvation Army Donation Value Guide and IRS Publication 561 (December 2025).</p>
 <div style="border-bottom:1px solid #dbe6dd;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">What is fair market value?</h3><p style="margin:0;font-size:15px">Fair Market Value (FMV) is the price at which property would change hands between a willing buyer and a willing seller, neither being under any compulsion to buy or sell, and both having reasonable knowledge of the relevant facts. For used garden tools, that means thrift-shop value — what a resale store would charge for the same item in similar condition.</p></div>
 <div style="border-bottom:1px solid #dbe6dd;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">Can I deduct what I originally paid for a tool?</h3><p style="margin:0;font-size:15px">No. You cannot deduct the original sticker price you paid years ago, nor the replacement cost of a new tool. You must use the item’s Fair Market Value on the date of contribution — the thrift-shop value in comparable condition.</p></div>
 <div style="border-bottom:1px solid #dbe6dd;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">Do I need a receipt for donated tools?</h3><p style="margin:0;font-size:15px">Yes. Keep a written receipt from the charity showing the date, the items donated and their values. The receipt worksheet above builds an itemized record you can print and keep with your tax documents.</p></div>
-<div style="border-bottom:0;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">What if a single donated item is worth more than $500?</h3><p style="margin:0;font-size:15px">For non-cash donations over $500, the IRS generally requires Form 8283, and an individual item claimed at over $500 needs a qualified appraisal attached to your return. See our <a href="articles/are-garden-tool-donations-tax-deductible.html">tax deductibility guide</a> for the full IRS rules.</p></div>
+<div style="border-bottom:1px solid #dbe6dd;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">What if a single donated item is worth more than $500?</h3><p style="margin:0;font-size:15px">For non-cash donations over $500 in total for the year, the IRS generally requires Form 8283. A qualified appraisal is required only when a single item — or a group of similar items — is claimed at over $5,000. The one exception: a household item that is not in good used condition or better and claimed at over $500 also needs a qualified appraisal. See our <a href="articles/are-garden-tool-donations-tax-deductible.html">tax deductibility guide</a> for the full IRS rules.</p></div>
+<div style="border-bottom:1px solid #dbe6dd;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">How much is a donated lawn mower worth?</h3><p style="margin:0;font-size:15px">The Salvation Army Donation Value Guide lists a push mower at $26–$104 and a riding mower at $104–$311. Pick a value inside the range that fits your mower’s age and condition, and use the calculator above to sanity-check it. See our <a href="articles/where-to-donate-a-riding-lawn-mower.html">riding mower donation guide</a> for pickup rules.</p></div>
+<div style="border-bottom:0;padding:18px 0"><h3 style="margin:0 0 8px;font-size:18px;color:#163022">What happened to TurboTax ItsDeductible?</h3><p style="margin:0;font-size:15px">Intuit discontinued ItsDeductible on 21 October 2025. The Salvation Army and Goodwill donation value guides are the free replacements for looking up thrift-store values — and the calculator on this page estimates the same fair market value from your item’s price, age and condition.</p></div>
 </section>
 </section>
 
