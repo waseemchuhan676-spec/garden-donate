@@ -161,11 +161,11 @@ button{cursor:pointer}
 header{
   background:
     radial-gradient(circle at 85% 15%, rgba(46, 125, 75, 0.35) 0%, transparent 55%),
-    linear-gradient(135deg, rgba(13, 34, 21, 0.92) 0%, rgba(18, 51, 31, 0.88) 50%, rgba(22, 64, 38, 0.84) 100%),
-    url('../hero-garden-tools.jpg') center 35% / cover no-repeat;
+    linear-gradient(135deg, rgba(13, 34, 21, 0.80) 0%, rgba(18, 51, 31, 0.75) 50%, rgba(22, 64, 38, 0.70) 100%),
+    url('../christmas-garden-decor.jpg') center 30% / cover no-repeat;
   color:#fff;
   position:relative;
-  border-bottom:2px solid #236b3a;
+  border-bottom:3px solid #c9a227;
 }
 .top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.14)}
 .brand{font-weight:900;font-size:19px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px}
@@ -821,6 +821,26 @@ footer{background:#142d1f;color:#dcebdc;padding:45px 0}
 .xmas-hero{margin:0 0 22px}
 .xmas-hero img{width:100%;height:auto;border-radius:12px;display:block}
 .xmas-hero figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+body{background:#f7f4ec}
+.article-body{border-top:4px solid #c9a227}
+footer{border-top:3px solid #c9a227}
+.eyebrow{border-color:#f5d76e66;background:#f5d76e1f;color:#f5d76e}
+.hero{position:relative;overflow:hidden}
+.xmas-snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.xmas-snow span{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:xmas-fall linear infinite}
+.xmas-snow span:nth-child(1){left:4%;width:7px;height:7px;animation-duration:11s;animation-delay:0s}
+.xmas-snow span:nth-child(2){left:11%;width:5px;height:5px;animation-duration:9s;animation-delay:1.5s}
+.xmas-snow span:nth-child(3){left:18%;width:9px;height:9px;animation-duration:13s;animation-delay:3s}
+.xmas-snow span:nth-child(4){left:26%;width:6px;height:6px;animation-duration:10s;animation-delay:.8s}
+.xmas-snow span:nth-child(5){left:34%;width:8px;height:8px;animation-duration:12s;animation-delay:2.2s}
+.xmas-snow span:nth-child(6){left:42%;width:5px;height:5px;animation-duration:9.5s;animation-delay:4s}
+.xmas-snow span:nth-child(7){left:50%;width:10px;height:10px;animation-duration:14s;animation-delay:1s}
+.xmas-snow span:nth-child(8){left:58%;width:6px;height:6px;animation-duration:10.5s;animation-delay:2.8s}
+.xmas-snow span:nth-child(9){left:66%;width:8px;height:8px;animation-duration:12.5s;animation-delay:.4s}
+.xmas-snow span:nth-child(10){left:74%;width:5px;height:5px;animation-duration:9s;animation-delay:3.6s}
+.xmas-snow span:nth-child(11){left:82%;width:9px;height:9px;animation-duration:13.5s;animation-delay:1.8s}
+.xmas-snow span:nth-child(12){left:91%;width:6px;height:6px;animation-duration:11s;animation-delay:5s}
+@keyframes xmas-fall{0%{transform:translate(0,-12px);opacity:0}10%{opacity:.75}90%{opacity:.75}100%{transform:translate(24px,640px);opacity:0}}
 </style>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
@@ -857,6 +877,7 @@ footer{background:#142d1f;color:#dcebdc;padding:45px 0}
 </div>
 
 <div class="hero">
+<div class="xmas-snow" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <div class="breadcrumb">
 <span>Home</span> <span>›</span>
 <span>Articles</span> <span>›</span>
