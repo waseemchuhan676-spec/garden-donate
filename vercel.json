@@ -27,6 +27,26 @@
       "source": "/articles/where-to-donate-used-gardening-tools.html",
       "destination": "/where-to-donate.html",
       "permanent": true
+    },
+    {
+      "source": "/articles/where-to-donate-garden-tools.html",
+      "destination": "/where-to-donate.html",
+      "permanent": true
+    },
+    {
+      "source": "/articles/where-to-donate-used-garden-tools.html",
+      "destination": "/where-to-donate.html",
+      "permanent": true
+    },
+    {
+      "source": "/articles/can-you-donate-garden-tools.html",
+      "destination": "/where-to-donate.html#used-old-tools",
+      "permanent": true
+    },
+    {
+      "source": "/articles/how-to-donate-garden-tools.html",
+      "destination": "/where-to-donate.html",
+      "permanent": true
     }
   ],
   "headers": [
