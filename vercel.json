@@ -47,6 +47,26 @@
       "source": "/articles/how-to-donate-garden-tools.html",
       "destination": "/where-to-donate.html",
       "permanent": true
+    },
+    {
+      "source": "/articles/where-to-donate-lawn-mowers.html",
+      "destination": "/articles/where-to-donate-a-lawn-mower.html",
+      "permanent": true
+    },
+    {
+      "source": "/articles/can-you-donate-lawn-mowers.html",
+      "destination": "/articles/where-to-donate-a-lawn-mower.html#can-you-donate-a-lawn-mower",
+      "permanent": true
+    },
+    {
+      "source": "/articles/does-salvation-army-accept-lawn-mowers.html",
+      "destination": "/articles/does-salvation-army-take-lawn-mowers.html#mower-types",
+      "permanent": true
+    },
+    {
+      "source": "/articles/does-salvation-army-pick-up-lawn-mowers.html",
+      "destination": "/articles/does-salvation-army-take-lawn-mowers.html#salvation-army-pickup",
+      "permanent": true
     }
   ],
   "headers": [
